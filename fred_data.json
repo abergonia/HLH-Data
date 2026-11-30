@@ -1,227 +1,107 @@
 {
-  "pulled_at": "2026-11-23T10:17:16.944661+00:00",
-  "pulled_at_local": "2026-11-23 10:17:16",
+  "pulled_at": "2026-11-30T11:01:48.255174+00:00",
+  "pulled_at_local": "2026-11-30 11:01:48",
   "source": "FRED public CSV (no API key)",
   "series": {
     "DFEDTARU": {
       "name": "Fed Funds Target \u2014 Upper Bound",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-22",
-      "latest_value": 4.0,
-      "prior_value": 4.0,
-      "value_1w_ago": 4.0,
-      "value_1m_ago": 4.0,
-      "value_1y_ago": 4.0,
-      "observation_count": 550
+      "latest_value": null
     },
     "DFEDTARL": {
       "name": "Fed Funds Target \u2014 Lower Bound",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-22",
-      "latest_value": 3.75,
-      "prior_value": 3.75,
-      "value_1w_ago": 3.75,
-      "value_1m_ago": 3.75,
-      "value_1y_ago": 3.75,
-      "observation_count": 550
+      "latest_value": null
     },
     "DGS2": {
       "name": "2-Year Treasury Yield",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-19",
-      "latest_value": 4.76,
-      "prior_value": 4.8,
-      "value_1w_ago": 4.86,
-      "value_1m_ago": 4.79,
-      "value_1y_ago": 3.58,
-      "observation_count": 374
+      "latest_value": null
     },
     "DGS5": {
       "name": "5-Year Treasury Yield",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-19",
-      "latest_value": 4.86,
-      "prior_value": 4.89,
-      "value_1w_ago": 4.95,
-      "value_1m_ago": 4.94,
-      "value_1y_ago": 3.71,
-      "observation_count": 374
+      "latest_value": null
     },
     "DGS10": {
       "name": "10-Year Treasury Yield",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-19",
-      "latest_value": 5.04,
-      "prior_value": 5.07,
-      "value_1w_ago": 5.1,
-      "value_1m_ago": 5.12,
-      "value_1y_ago": 4.13,
-      "observation_count": 374
+      "latest_value": null
     },
     "T10Y2Y": {
       "name": "10Y-2Y Treasury Spread",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-20",
-      "latest_value": 0.29,
-      "prior_value": 0.28,
-      "value_1w_ago": 0.27,
-      "value_1m_ago": 0.32,
-      "value_1y_ago": 0.55,
-      "observation_count": 375
+      "latest_value": null
     },
     "SOFR": {
       "name": "SOFR",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-19",
-      "latest_value": 3.91,
-      "prior_value": 3.9,
-      "value_1w_ago": 3.9,
-      "value_1m_ago": 3.88,
-      "value_1y_ago": 3.91,
-      "observation_count": 373
+      "latest_value": null
     },
     "MORTGAGE30US": {
       "name": "30-Year Fixed Mortgage Rate",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-19",
-      "latest_value": 7.28,
-      "prior_value": 7.11,
-      "value_1w_ago": 7.11,
-      "value_1m_ago": 7.4,
-      "value_1y_ago": 6.24,
-      "observation_count": 79
+      "latest_value": null
     },
     "DPRIME": {
       "name": "Bank Prime Loan Rate",
       "group": "Rates & Policy",
-      "latest_date": "2026-11-09",
-      "latest_value": 7.0,
-      "prior_value": 7.0,
-      "value_1w_ago": 7.0,
-      "value_1m_ago": 7.0,
-      "value_1y_ago": 7.0,
-      "observation_count": 376
+      "latest_value": null
     },
     "DCOILWTICO": {
       "name": "WTI Crude Oil (spot)",
       "group": "Inflation & Growth",
-      "latest_date": "2026-11-17",
-      "latest_value": 89.53,
-      "prior_value": 89.24,
-      "value_1w_ago": 89.62,
-      "value_1m_ago": 108.21,
-      "value_1y_ago": 60.66,
-      "observation_count": 373
+      "latest_value": null
     },
     "CPIAUCSL": {
       "name": "CPI \u2014 All Items (index)",
       "group": "Inflation & Growth",
-      "latest_date": "2026-10-01",
-      "latest_value": 337.476,
-      "prior_value": 336.298,
-      "value_1w_ago": 336.298,
-      "value_1m_ago": 336.298,
-      "value_1y_ago": 324.245,
-      "observation_count": 17
+      "latest_value": null
     },
     "CPILFESL": {
       "name": "Core CPI (index)",
       "group": "Inflation & Growth",
-      "latest_date": "2026-10-01",
-      "latest_value": 339.9,
-      "prior_value": 338.896,
-      "value_1w_ago": 338.896,
-      "value_1m_ago": 338.896,
-      "value_1y_ago": 330.418,
-      "observation_count": 17
+      "latest_value": null
     },
     "PCEPILFE": {
       "name": "Core PCE (index)",
       "group": "Inflation & Growth",
-      "latest_date": "2026-09-01",
-      "latest_value": 130.902,
-      "prior_value": 130.489,
-      "value_1w_ago": 130.489,
-      "value_1m_ago": 130.489,
-      "value_1y_ago": 126.94,
-      "observation_count": 17
+      "latest_value": null
     },
     "INDPRO": {
       "name": "Industrial Production (index)",
       "group": "Inflation & Growth",
-      "latest_date": "2026-10-01",
-      "latest_value": 103.3954,
-      "prior_value": 103.8458,
-      "value_1w_ago": 103.8458,
-      "value_1m_ago": 103.8458,
-      "value_1y_ago": 101.2195,
-      "observation_count": 18
+      "latest_value": null
     },
     "ISRATIO": {
       "name": "Total Business Inventories-to-Sales",
       "group": "Trade & Inventory (GFS)",
-      "latest_date": "2026-09-01",
-      "latest_value": 1.33,
-      "prior_value": 1.35,
-      "value_1w_ago": 1.35,
-      "value_1m_ago": 1.35,
-      "value_1y_ago": 1.42,
-      "observation_count": 17
+      "latest_value": null
     },
     "TLNRESCONS": {
       "name": "Nonresidential Construction Spending",
       "group": "Construction & RE (HLC)",
-      "latest_date": "2026-09-01",
-      "latest_value": 1324954.0,
-      "prior_value": 1317186.0,
-      "value_1w_ago": 1317186.0,
-      "value_1m_ago": 1317186.0,
-      "value_1y_ago": 1301557.0,
-      "observation_count": 17
+      "latest_value": null
     },
     "WPUSI012011": {
       "name": "PPI \u2014 Inputs to Construction",
       "group": "Construction & RE (HLC)",
-      "latest_date": "2026-10-01",
-      "latest_value": 381.552,
-      "prior_value": 378.523,
-      "value_1w_ago": 378.523,
-      "value_1m_ago": 378.523,
-      "value_1y_ago": 340.3,
-      "observation_count": 18
+      "latest_value": null
     },
     "UNRATE": {
       "name": "Unemployment Rate",
       "group": "Labor & Credit (LCB)",
-      "latest_date": "2026-10-01",
-      "latest_value": 4.1,
-      "prior_value": 4.2,
-      "value_1w_ago": 4.2,
-      "value_1m_ago": 4.2,
-      "value_1y_ago": 4.4,
-      "observation_count": 17
+      "latest_value": null
     },
     "DRBLACBS": {
       "name": "Delinquency Rate \u2014 Business Loans",
       "group": "Labor & Credit (LCB)",
-      "latest_date": "2026-04-01",
-      "latest_value": 1.27,
-      "prior_value": 1.33,
-      "value_1w_ago": 1.33,
-      "value_1m_ago": 1.33,
-      "value_1y_ago": 1.29,
-      "observation_count": 5
+      "latest_value": null
     },
     "DRCLACBS": {
       "name": "Delinquency Rate \u2014 Consumer Loans",
       "group": "Labor & Credit (LCB)",
-      "latest_date": "2026-04-01",
-      "latest_value": 2.62,
-      "prior_value": 2.64,
-      "value_1w_ago": 2.64,
-      "value_1m_ago": 2.64,
-      "value_1y_ago": 2.75,
-      "observation_count": 5
+      "latest_value": null
     }
   }
 }
